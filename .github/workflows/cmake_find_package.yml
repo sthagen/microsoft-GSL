@@ -1,9 +1,9 @@
 name: cmake_find_package
 on:
   push:
-    branches: [ main ]
+    branches: [ main, 'rel/*' ]
   pull_request:
-    branches: [ main ]
+    branches: [ main, 'rel/*' ]
 
 jobs:
   cmake-find-package:
@@ -14,7 +14,7 @@ jobs:
         os: [ ubuntu-latest, macos-latest ]
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: lukka/get-cmake@fffaaafeea488556c2c12dad60690008bc1caacb # v4.4.2
+      - uses: lukka/get-cmake@a1a8216777d3cbbf5602c73b9ddd3e98257ecdc4 # v4.5.1
         with:
           cmakeVersion: 3.14.0
       - name: Configure GSL
